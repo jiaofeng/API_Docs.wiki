@@ -1,1 +1,1 @@
-[返回首页](../wiki)   [EN-US](../../../API_Docs_en/wiki)
+[EN-US](../../API_Docs_en/wiki)
